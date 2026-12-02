@@ -36,7 +36,7 @@ jobs:
         working-directory: src-repo
         run: |
           python3 tools/build.py --variant kurs
-          mkdir -p ../_site && cp www-kurs/index.html ../_site/index.html
+          mkdir -p ../_site && cp www-kurs/index.html ../_site/index.html && cp -r www-kurs/chunks ../_site/chunks
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
